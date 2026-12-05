@@ -80,3 +80,7 @@ El lector de voz utiliza los motores de síntesis instalados en Android. Si no h
 - La cadena SQL se configura con `dotnet user-secrets`; no debe agregarse a `appsettings.json` ni subirse al repositorio.
 - `Android/local.properties` es un archivo local de Android Studio y no se necesita compartirlo.
 - Si cambia la IP o el puerto de la API, actualiza `API_BASE_URL` y vuelve a compilar la app.
+
+Enlace del video
+https://drive.google.com/file/d/1fNuMb9Q12RxOq62eQVDirUXsTbjnA-sw/view?usp=drive_link
+
