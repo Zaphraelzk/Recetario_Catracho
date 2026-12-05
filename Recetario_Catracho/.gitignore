@@ -1,0 +1,16 @@
+
+# Archivos generados por Android Studio y Gradle
+**/.gradle/
+**/.idea/
+**/build/
+**/local.properties
+
+# Archivos generados por .NET
+**/bin/
+**/obj/
+
+# Configuracion local y credenciales
+**/appsettings.Development.json
+
+# Copias comprimidas
+*.rar

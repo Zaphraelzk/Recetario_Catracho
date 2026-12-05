@@ -1,0 +1,13 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/catracho_superficie" />
+            <corners android:radius="14dp" />
+            <stroke android:width="1dp" android:color="#CDBB9D" />
+        </shape>
+    </item>
+    <item
+        android:drawable="@drawable/ic_arrow_down_catracho"
+        android:gravity="right|center_vertical"
+        android:right="12dp" />
+</layer-list>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Paleta cálida del diseño Recetario Catracho -->
+    <color name="catracho_fondo">#F8F4E9</color>
+    <color name="catracho_superficie">#FFFEFA</color>
+    <color name="catracho_marron">#302219</color>
+    <color name="catracho_terracota">#A84B2D</color>
+    <color name="catracho_dorado">#EFAE72</color>
+    <color name="catracho_beige">#EFE6D1</color>
+    <color name="catracho_borde">#E5DCC9</color>
+    <color name="catracho_texto">#4D4033</color>
+    <color name="catracho_secundario">#786F62</color>
+    <color name="catracho_rojo">#B3261E</color>
+</resources>
